@@ -1,0 +1,47 @@
+{
+  "name": "facet-icons",
+  "displayName": "Facet Icons",
+  "description": "A file and folder icon theme where every icon shares one rounded tile: same size, same stroke, mid-tone colours.",
+  "version": "0.1.0",
+  "publisher": "crlsvn",
+  "author": "Carlos",
+  "license": "MIT",
+  "icon": "icon.png",
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "icon theme",
+    "file icons",
+    "folder icons",
+    "minimal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cvrnz/facet-icons.git"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "package": "node build.mjs && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.9.2"
+  },
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "facet",
+        "label": "Facet",
+        "path": "./themes/facet.json"
+      },
+      {
+        "id": "facet-tinted",
+        "label": "Facet Tinted",
+        "path": "./themes/facet-tinted.json"
+      }
+    ]
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  }
+}

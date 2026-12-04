@@ -1,0 +1,13 @@
+.vscode/**
+.venv/**
+.gitignore
+src/**
+tools/**
+fonts/**
+build.mjs
+pnpm-lock.yaml
+pnpm-workspace.yaml
+**/*.map
+*.vsix
+preview.svg
+preview.png
