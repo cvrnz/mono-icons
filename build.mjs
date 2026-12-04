@@ -2,8 +2,8 @@
 //
 //   node build.mjs
 //
-// Writes icons/filled/, icons/tinted/, themes/facet.json,
-// themes/facet-tinted.json and preview.svg. All of them are generated:
+// Writes icons/filled/, icons/tinted/, themes/mono.json,
+// themes/mono-tinted.json and preview.svg. All of them are generated:
 // change src/icons.mjs and rebuild instead of editing them.
 
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -135,8 +135,8 @@ for (const variant of VARIANTS) {
   }
 }
 mkdirSync(join(root, 'themes'), { recursive: true });
-writeFileSync(join(root, 'themes/facet.json'), JSON.stringify(theme('filled'), null, 2) + '\n');
-writeFileSync(join(root, 'themes/facet-tinted.json'), JSON.stringify(theme('tinted'), null, 2) + '\n');
+writeFileSync(join(root, 'themes/mono.json'), JSON.stringify(theme('filled'), null, 2) + '\n');
+writeFileSync(join(root, 'themes/mono-tinted.json'), JSON.stringify(theme('tinted'), null, 2) + '\n');
 writeFileSync(join(root, 'preview.svg'), preview());
 
 const count = Object.keys(files).length + Object.keys(folders).length * 2;

@@ -1,21 +1,21 @@
-# Facet Icons
+# Mono Icons
 
 A file and folder icon theme for VS Code where every icon is built on one rounded tile, so they are all the same size, use the same stroke weight, and come from one palette of mid-tone colours. The result is an explorer that reads as one even column.
 
-![All Facet icons, filled and tinted](preview.png)
+![All Mono icons, filled and tinted](preview.png)
 
 There are two themes:
 
-- **Facet**: solid tiles with a white mark.
-- **Facet Tinted**: faint tiles with a thin outline and a coloured mark. It is quieter on dark editor themes.
+- **Mono**: solid tiles with a white mark.
+- **Mono Tinted**: faint tiles with a thin outline and a coloured mark. It is quieter on dark editor themes.
 
 ## Install
 
-Facet isn't on the Marketplace yet. To install it:
+Mono Icons isn't on the Marketplace yet. To install it:
 
-1. Get `facet-icons-<version>.vsix` (from [Releases](https://github.com/cvrnz/facet-icons/releases) if there is one, or by building it as described below).
+1. Get `mono-icons-<version>.vsix` (from [Releases](https://github.com/cvrnz/mono-icons/releases) if there is one, or by building it as described below).
 2. In VS Code, run **Extensions: Install from VSIX...** and pick the file.
-3. Run **Preferences: File Icon Theme** and choose **Facet** or **Facet Tinted**.
+3. Run **Preferences: File Icon Theme** and choose **Mono** or **Mono Tinted**.
 
 ## What's covered
 
@@ -29,7 +29,7 @@ The full mapping is in [src/icons.mjs](src/icons.mjs).
 
 ```sh
 pnpm install
-pnpm run package   # builds the icons and writes facet-icons-<version>.vsix
+pnpm run package   # builds the icons and writes mono-icons-<version>.vsix
 ```
 
 To work on it, open the folder in VS Code and press `F5`. That opens a window with the extension loaded; choose the theme there and reload the window after each `pnpm run build`.

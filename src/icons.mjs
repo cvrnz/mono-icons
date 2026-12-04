@@ -1,4 +1,4 @@
-// Every icon in Facet, and which files and folders get it.
+// Every icon in Mono Icons, and which files and folders get it.
 //
 // File icons are a 22 px rounded tile on the 24 px grid, carrying either a
 // letter mark (`label`, outlined in letters.json) or a stroke glyph (`glyph`).
