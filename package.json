@@ -2,7 +2,7 @@
   "name": "mono-icons",
   "displayName": "Mono Icons",
   "description": "A file and folder icon theme where every icon shares one rounded tile: same size, same stroke, mid-tone colours.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "crlsvn",
   "author": "Carlos",
   "license": "MIT",

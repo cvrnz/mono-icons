@@ -2,7 +2,7 @@
 //
 // File icons are a 22 px rounded tile on the 24 px grid, carrying either a
 // letter mark (`label`, outlined in letters.json) or a stroke glyph (`glyph`).
-// Folder icons are a folder of the same width with the glyph at half size.
+// Folders all share one plain folder of the same width.
 
 export const palette = {
   blue: '#3D8BDB', cyan: '#2BAFC4', teal: '#26A98B', green: '#5BAE4C', olive: '#A9B83A',
@@ -32,16 +32,12 @@ export const glyphs = {
   sliders: 'M6 8h12M6 16h12M10 5.5v5M14 13.5v5',
   book: 'M12 7.5c-2-1.5-4.5-1.5-6.5-1v11c2-.5 4.5-.5 6.5 1 2-1.5 4.5-1.5 6.5-1v-11c-2-.5-4.5-.5-6.5 1zM12 7.5v11',
   lines: 'M7 8h10M7 12h10M7 16h6',
-  grid: 'M6.5 6.5H11V11H6.5zM13 6.5h4.5V11H13zM6.5 13H11v4.5H6.5zM13 13h4.5v4.5H13z',
-  out: 'M12 6v9M8 11l4 4 4-4M7 18.5h10',
   zip: 'M12 5v1.5M12 8.5V10M12 12v1.5M10 15.5h4V19h-4z',
   note: 'M10 17V7l8-1.5v9.5M10 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM18 15a2 2 0 1 1-4 0 2 2 0 0 1 4 0z',
   play: 'M9 7.5v9l7.5-4.5z',
   seal: 'M16 10a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM9.5 13.5L8.5 19l3.5-2 3.5 2-1-5.5',
   db: 'M18 7c0 1.1-2.7 2-6 2s-6-.9-6-2 2.7-2 6-2 6 .9 6 2zM6 7v10c0 1.1 2.7 2 6 2s6-.9 6-2V7M6 12c0 1.1 2.7 2 6 2s6-.9 6-2',
   doc: 'M8 5h5.5L17 8.5V19H8zM13 5v4h4',
-  wrench: 'M14.5 5.5a3.5 3.5 0 0 0-3.2 4.9L5.8 15.9a1.5 1.5 0 0 0 2.1 2.1l5.5-5.5a3.5 3.5 0 0 0 4.9-3.2l-2.2 2.2-2.1-.5-.5-2.1z',
-  globe: 'M19 12a7 7 0 1 1-14 0 7 7 0 0 1 14 0zM5 12h14M12 5c2 2 3 4.3 3 7s-1 5-3 7c-2-2-3-4.3-3-7s1-5 3-7z',
 };
 
 const p = palette;
@@ -125,22 +121,5 @@ export const files = {
 // The icon for any file nothing above matches.
 export const defaultFile = 'text';
 
-// Folder icons. `names` are folder names (lower case).
-export const folders = {
-  src: { color: p.blue, glyph: g.code, names: ['src', 'source', 'sources', 'app', 'packages'] },
-  components: { color: p.cyan, glyph: g.grid, names: ['components', 'component', 'ui', 'widgets', 'views', 'pages', 'routes'] },
-  assets: { color: p.pink, glyph: g.image, names: ['assets', 'images', 'img', 'icons', 'media', 'public', 'static', 'fonts'] },
-  tests: { color: p.teal, glyph: g.flask, names: ['tests', 'test', '__tests__', 'spec', 'specs', 'e2e', 'fixtures'] },
-  github: { color: p.violet, glyph: g.branch, names: ['.github', '.gitlab', '.git', '.husky'] },
-  modules: { color: p.green, glyph: g.box, names: ['node_modules', 'vendor', '.venv', 'venv', 'site-packages', '.pnpm-store'] },
-  config: { color: p.slate, glyph: g.sliders, names: ['config', 'configs', '.vscode', '.idea', '.config', 'settings', '.claude'] },
-  dist: { color: p.orange, glyph: g.out, names: ['dist', 'build', 'out', 'target', 'release', '.next', '.output', 'bin'] },
-  docs: { color: p.indigo, glyph: g.lines, names: ['docs', 'doc', 'documentation', 'notes'] },
-  lib: { color: p.violet, glyph: g.stack, names: ['lib', 'libs', 'shared', 'core', 'common'] },
-  scripts: { color: p.teal, glyph: g.prompt, names: ['scripts', 'script', 'tools', 'tasks'] },
-  styles: { color: p.pink, glyph: g.hash, names: ['styles', 'style', 'css', 'scss', 'theme', 'themes'] },
-  api: { color: p.amber, glyph: g.globe, names: ['api', 'server', 'backend', 'services', 'service'] },
-  utils: { color: p.cyan, glyph: g.wrench, names: ['utils', 'util', 'helpers', 'helper', 'hooks'] },
-  data: { color: p.teal, glyph: g.db, names: ['data', 'db', 'database', 'migrations', 'prisma', 'supabase'] },
-  default: { color: p.mist, glyph: '', names: [] },
-};
+// Every folder gets the same plain icon, open or closed.
+export const folder = { color: p.mist };

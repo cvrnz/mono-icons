@@ -21,7 +21,7 @@ Mono Icons isn't on the Marketplace yet. To install it:
 
 Languages get a two- or three-letter mark: TypeScript, JavaScript, TSX and JSX, Python, Rust, Go, Kotlin, C, C++, C#, Java, Ruby, PHP, Swift, Lua, Vue, Svelte, Dart and YAML. Everything else gets a glyph: HTML and XML, CSS and SCSS, JSON, Markdown, shell, Docker, git, `package.json` and other manifests, `.env`, lockfiles, images, SVG, fonts, audio, video, archives, PDF, SQL, tests, config files, README, LICENSE and plain text.
 
-There are 16 folder icons, each with an open version: `src`, components, assets, tests, `.github`, `node_modules`, config, dist, docs, lib, scripts, styles, api, utils, data and a default folder. Each one covers common alternate names (for example, `build`, `out` and `target` all use the dist icon).
+Every folder uses the same plain folder icon, and it doesn't change when the folder is open, so folders stay quiet next to the coloured file icons.
 
 The full mapping is in [src/icons.mjs](src/icons.mjs).
 
